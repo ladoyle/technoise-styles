@@ -1,0 +1,33 @@
+{
+  "name": "technoise-styles",
+  "version": "1.0.0",
+  "description": "Shared colors, type, spacing, font and logos for the TechNoise sites",
+  "private": true,
+  "type": "module",
+  "repository": "github:ladoyle/technoise-styles",
+  "files": [
+    "*.css",
+    "brand",
+    "brand-mark.js",
+    "brand-mark.d.ts",
+    "fonts"
+  ],
+  "sideEffects": [
+    "*.css"
+  ],
+  "exports": {
+    "./tokens.css": "./tokens.css",
+    "./fonts.css": "./fonts.css",
+    "./global.css": "./global.css",
+    "./brand-mark": {
+      "types": "./brand-mark.d.ts",
+      "default": "./brand-mark.js"
+    },
+    "./brand/*": "./brand/*",
+    "./fonts/*": "./fonts/*",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
