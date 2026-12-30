@@ -34,8 +34,12 @@ import fullSvg from "technoise-styles/brand/technoise-logo-full.svg?raw";
 ## Change a style
 
 1. Edit it here on a branch, run `npm test`, and raise the `version` in `package.json`.
-2. After the pull request merges, tag that commit `v<version>`.
+2. Merge the pull request. `.github/workflows/release.yml` then tags it `v<version>` and lists it on
+   the [releases page](https://github.com/ladoyle/technoise-styles/releases). Without a new version
+   number, nothing is released.
 3. In each site, run the install command above with the new tag and open a pull request.
+
+Never move or delete a tag that a site has installed: release a new version instead.
 
 A site keeps the version it installed until step 3, so nothing changes on a live site without a
 review there. Renaming or removing a token breaks sites that use it, so raise the major version.
