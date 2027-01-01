@@ -1,6 +1,6 @@
 {
   "name": "technoise-styles",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Shared colors, type, spacing, font and logos for the TechNoise sites",
   "private": true,
   "type": "module",
